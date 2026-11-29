@@ -12,6 +12,7 @@ A responsive personal portfolio showcasing my skills, education, and selected pr
 - Transformer-Based Multilingual Language Identification
 - College Management Platform
 - Customer Sales Analysis
+- [Automated Survey Data Cleaning and Quality Analysis](./projects/survey-data-cleaning/README.md)
 
 ## Technologies
 
