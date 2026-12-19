@@ -1,31 +1,42 @@
-# Rajashekhar Varimadla — Portfolio
+# Rajashekhar Varimadla — QA Tester Portfolio
 
-A responsive personal portfolio showcasing my skills, education, and selected projects across data analytics, machine learning, Python development, and web development.
+A personal portfolio focused on software quality assurance and test automation.
 
 ## Live portfolio
 
 [View the live website](https://rajashekhar-portfolio.rajvarimadla.chatgpt.site)
 
-## Featured projects
+## Featured project
 
-- Machine Learning-Based Stroke Prediction from Retinal Images
-- Transformer-Based Multilingual Language Identification
-- College Management Platform
-- Customer Sales Analysis
-- [Automated Survey Data Cleaning and Quality Analysis](./projects/survey-data-cleaning/README.md)
+### E-Commerce Automation Testing Framework
+A UI automation project built with Java, Selenium WebDriver, TestNG, and Maven.
 
-## Technologies
+- Page Object Model (POM) structure
+- Login and product workflow test coverage
+- Add-to-cart and checkout scenarios
+- Test execution with TestNG
+- Extent Reports and failure screenshots
 
-- HTML5
-- CSS3
-- JavaScript
-- Responsive web design
-- Accessible semantic markup
+[View the project on GitHub](https://github.com/Rajashekhar7993/ecommerce-automation)
+
+## Skills
+
+- **Manual testing:** Functional, smoke, regression, and retesting
+- **Automation:** Java, Selenium WebDriver, TestNG, Maven, Page Object Model
+- **API testing:** Postman, HTTP methods, JSON, status-code validation
+- **Database:** SQL, MySQL
+- **Tools:** Jira, Git, GitHub
+- **Programming fundamentals:** JavaScript, Python
+
+## Education
+
+B.Tech in Computer Science and Engineering (2022–2026)
 
 ## Run locally
 
-Download or clone this repository, then open `index.html` in a web browser. No installation or build step is required.
+Clone or download this repository and open `index.html` in a browser. No build step is required.
 
 ## Author
 
-Rajashekhar Varimadla — Computer Science Engineering graduate focused on data analytics, machine learning, Python, and web development.
+Rajashekhar Varimadla — Junior QA Engineer | Software Test Engineer
+Hyderabad, Telangana, India
