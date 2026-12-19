@@ -261,3 +261,7 @@ pre { margin: 0; overflow-x: auto; color: #c9d4e0; font: 400 0.88rem/1.8 "DM Mon
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+.project-link { display: inline-flex; margin-top: 22px; color: var(--accent); font-size: 0.88rem; font-weight: 800; border-bottom: 1px solid rgba(71, 229, 188, 0.35); padding-bottom: 4px; }
+.project-link:hover { color: #8ff5da; border-color: currentColor; }
+.project-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 3px; }
